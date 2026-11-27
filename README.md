@@ -1,26 +1,17 @@
-[![MasterHead](https://miro.medium.com/v2/resize:fit:1358/1*ZXCnATiJsFR1jO4O-oDzgw.gif)](https://fulaytar.io)
-<h1 align="center">Hi 👋, I'm Ivan</h1>
-<h3 align="center">A passionate frontend developer from Ukraine</h3>
-<img align="right" alt="coding" width="400" src="https://ruya.studio/assets/images/dev.webp">
+MasterHead
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=fulaytar&label=Profile%20views&color=0e75b6&style=flat" alt="fulaytar" /> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- ⚡ Fun fact **Eat, sleep, code, repeat**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/ivan_stepanowich" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ivan_stepanowich" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=fulaytar&show_icons=true&locale=en&layout=compact" alt="fulaytar" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=fulaytar&show_icons=true&locale=en" alt="fulaytar" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=fulaytar&" alt="fulaytar" /></p>
-
-
+<h1 align="center">Hi 👋, I'm Ivan</h1> <p align="center"> <a href="https://github.com/fulaytar"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=620&lines=Frontend+Developer+from+Ukraine+%F0%9F%87%BA%F0%9F%87%A6;QA+Engineer+%E2%80%94+I+find+bugs+before+users+do+%F0%9F%90%9E;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL;Eat%2C+sleep%2C+code%2C+test%2C+repeat+%F0%9F%94%81" alt="Typing SVG" /> </a> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=fulaytar&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /> <a href="https://instagram.com/ivan_stepanowich"><img src="https://img.shields.io/badge/Instagram-ivan__stepanowich-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a> </p> <img align="right" alt="coding" width="380" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" />
+👨‍💻 About me
+🎨 Frontend developer — React, TypeScript, Vite, Tailwind
+🐞 QA engineer — manual & E2E testing of web, mobile and back-office apps
+🔧 I don't only report bugs — I fix them on the frontend too
+🐧 Self-hosting — Ubuntu VPS, Node.js API, PostgreSQL, Caddy, systemd
+🤖 Building and testing with AI agents every day
+⚡ Fun fact: Eat, sleep, code, test, repeat
+<br clear="right" /> <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+🧰 What I do
+<table> <tr> <td width="50%" valign="top"> <h4>🎨 Frontend</h4> <ul> <li>SPA on React + TypeScript + Vite</li> <li>Responsive UI, mobile-first (360–430 px)</li> <li>REST API integration, auth via HttpOnly cookies</li> <li>i18n, error states, retries, autosave</li> <li>Android builds of web apps</li> </ul> </td> <td width="50%" valign="top"> <h4>🐞 QA</h4> <ul> <li>Runbook-driven E2E on stage & prod</li> <li>Payments, cards, IBAN, crypto, KYC flows</li> <li>Idempotency, double submits, race conditions</li> <li>Roles & permissions, security edge cases</li> <li>Android on a real device: traffic, logs, retests</li> </ul> </td> </tr> </table> <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+🛠️ Languages and Tools
+<p align="left"> <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,nodejs,postgres,py&theme=dark" alt="languages" /> <br/> <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,git,github,vercel,figma,androidstudio,vscode,postman&theme=dark" alt="tools" /> </p> <p align="left"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" /> <img src="https://img.shields.io/badge/Chrome_DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="DevTools" /> <img src="https://img.shields.io/badge/adb_%2B_scrcpy-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="adb + scrcpy" /> <img src="https://img.shields.io/badge/mitmproxy-111111?style=for-the-badge&logo=wireshark&logoColor=white" alt="mitmproxy" /> <img src="https://img.shields.io/badge/DataGrip-000000?style=for-the-badge&logo=datagrip&logoColor=white" alt="DataGrip" /> <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy" /> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" /> </p> <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+📊 GitHub Stats
+<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=fulaytar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=fulaytar&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=fulaytar&theme=tokyonight&hide_border=true" alt="streak" /> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=fulaytar&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" /> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:1e6bff,100:0b1d3a&height=100&section=footer" alt="footer" /> </p>
